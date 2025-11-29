@@ -1,0 +1,8 @@
+READ ME
+
+As consultas ao acervo deve ser feita inserindo um titulo ou autor no respectivo campo
+
+O cadastramento de livros e clientes deve ser feito preenchendo os respectivos campos
+
+Consultas ao histórico e devoluções são feitas inserindo o CPF no ultimo bloco e clicando
+no respectivo botão
